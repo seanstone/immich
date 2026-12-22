@@ -5,7 +5,7 @@ name: Fork server image
 on:
   push:
     branches: [my]
-    paths: ['server/**', 'web/**', 'open-api/**', 'packages/**', 'i18n/**', 'pnpm-lock.yaml', '.github/workflows/fork-server-image.yml']
+    paths: ['server/**', 'web/**', 'open-api/**', 'packages/**', 'native/**', 'i18n/**', 'pnpm-lock.yaml', 'mise.toml', 'mise.lock', '.mise/**', '.github/workflows/fork-server-image.yml']
   workflow_dispatch:
 
 concurrency:
